@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="تدبیر صنعت آندیا — مهندسی، طراحی و ساخت ماشین‌آلات و تجهیزات صنعتی و کشاورزی در زنجان">
+<meta property="og:title" content="تدبیر صنعت آندیا | Andia Industrial Solutions">
+<meta property="og:description" content="مهندسی، طراحی و ساخت ماشین‌آلات و تجهیزات صنعتی و کشاورزی">
+<meta property="og:image" content="images/banner-fans.jpg">
+<link rel="icon" type="image/png" href="images/andia-logo.png">
+<title>تدبیر صنعت آندیا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:#0B2D4D;text-decoration:none}a:hover{opacity:.88}
+input,textarea,button{font-family:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #F57C00;outline-offset:2px}
+.nav-links{display:flex}.nav-cta{display:inline-flex}.menu-btn{display:none}
+@media (max-width:900px){.nav-links,.nav-cta{display:none}.menu-btn{display:inline-flex}}
+@media (min-width:901px){.mobile-menu{display:none!important}}
+.hero-shade{background:linear-gradient(90deg,#0B2D4D 0%,#0B2D4D 50%,rgba(11,45,77,.75) 62%,rgba(11,45,77,0) 80%)}
+@media (max-width:820px){.hero-shade{background:linear-gradient(0deg,#0B2D4D 0%,rgba(11,45,77,.9) 60%,rgba(11,45,77,.6) 100%)}}
+</style>
+<script>
+/* ================================================================
+   موقعیت کارگاه آندیا — LOCATION
+   عدد اول عرض جغرافیایی (lat) و عدد دوم طول جغرافیایی (lng) است.
+   برای پیدا کردن آن: در Google Maps روی محل کارگاه راست‌کلیک کنید
+   و روی عددهایی که بالای منو نمایش داده می‌شود کلیک کنید تا کپی شود.
+   ================================================================ */
+var ANDIA_LOCATION = { lat: 36.655726, lng: 48.383517 };
+</script>
+</head>
+<body>
+<div id="top" dir="rtl" style="font-family: IRANSans, Vazirmatn, Tahoma, sans-serif; color: #0B2D4D; background: #FFFFFF; font-size: 16px; line-height: 1.85">
+
+<!-- Header -->
+<header style="position: sticky; top: 0; z-index: 20; background: #0B2D4D; box-shadow: 0 1px 0 #16416A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" aria-label="تدبیر صنعت آندیا — صفحه نخست" style="display: flex; align-items: center; gap: 16px; color: #FFFFFF">
+<img src="images/andia-logo.png" alt="Andia Industrial Solutions" style="height: 52px; width: auto; display: block">
+<span style="width: 1px; height: 36px; background: #2B5378"></span>
+<span style="font-weight: 800; font-size: 18px">تدبیر صنعت آندیا</span>
+</a>
+<nav class="nav-links" aria-label="منوی اصلی" style="align-items: center; gap: 28px">
+<a href="#top" style="color: #FFFFFF; font-size: 15px; font-weight: 700; border-bottom: 2px solid #F57C00; padding: 4px 0">صفحه نخست</a>
+<a href="#about" style="color: #C9D8E6; font-size: 15px; font-weight: 500">درباره ما</a>
+<a href="#services" style="color: #C9D8E6; font-size: 15px; font-weight: 500">خدمات</a>
+<a href="#products" style="color: #C9D8E6; font-size: 15px; font-weight: 500">محصولات</a>
+<a href="#contact" style="color: #C9D8E6; font-size: 15px; font-weight: 500">تماس با ما</a>
+</nav>
+<a class="nav-cta" href="#contact" style="align-items: center; gap: 8px; height: 46px; padding: 0 22px; border-radius: 23px; background: #F57C00; color: #0B2D4D; font-weight: 800; font-size: 15px">درخواست مشاوره</a>
+<button class="menu-btn" type="button" aria-label="باز کردن منو" onclick="document.getElementById('mobile-menu').toggleAttribute('hidden')" style="align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; border: 1px solid #2B5378; background: transparent; color: #FFFFFF; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</div>
+
+<nav id="mobile-menu" hidden class="mobile-menu" aria-label="منوی موبایل" style="display: flex; flex-direction: column; padding: 4px clamp(20px, 4vw, 40px) 20px; border-top: 1px solid #16416A">
+<a href="#top" onclick="document.getElementById('mobile-menu').setAttribute('hidden','')" style="color: #FFFFFF; padding: 10px 0">صفحه نخست</a>
+<a href="#about" onclick="document.getElementById('mobile-menu').setAttribute('hidden','')" style="color: #C9D8E6; padding: 10px 0">درباره ما</a>
+<a href="#services" onclick="document.getElementById('mobile-menu').setAttribute('hidden','')" style="color: #C9D8E6; padding: 10px 0">خدمات</a>
+<a href="#products" onclick="document.getElementById('mobile-menu').setAttribute('hidden','')" style="color: #C9D8E6; padding: 10px 0">محصولات</a>
+<a href="#contact" onclick="document.getElementById('mobile-menu').setAttribute('hidden','')" style="color: #0B2D4D; background: #F57C00; font-weight: 800; padding: 12px 18px; border-radius: 23px; margin-top: 8px; text-align: center">درخواست مشاوره</a>
+</nav>
+
+</header>
+
+<!-- Hero slider: banner style, live text over full-width photo -->
+<section aria-label="معرفی" style="position: relative; background: #0B2D4D; color: #FFFFFF; overflow: hidden">
+
+<div data-slide="1" style="position: relative; min-height: 600px; display: flex; align-items: center">
+<img src="images/banner-fans.jpg" alt="فن‌های صنعتی ساخته‌شده در کارگاه آندیا" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; display: block">
+<div class="hero-shade" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div style="position: relative; width: 100%; max-width: 1240px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 56px) 120px; box-sizing: border-box; display: flex; justify-content: flex-end">
+<div style="display: flex; flex-direction: column; gap: 22px; max-width: 580px">
+<span style="font-size: 15px; font-weight: 700; color: #7FD3D5">راهکارهای مهندسی برای صنعت پیشرو</span>
+<h1 style="margin: 0; font-size: clamp(2.1rem, 4.4vw, 3.8rem); line-height: 1.45; font-weight: 800">مهندسی، طراحی و ساخت ماشین‌آلات <span style="color: #F57C00">صنعتی</span></h1>
+<span style="width: 140px; height: 4px; border-radius: 2px; background: #F57C00"></span>
+<p style="margin: 0; font-size: 18px; color: #DDE7F0">ارائه خدمات مهندسی و ساخت تجهیزات متناسب با نیاز صنایع و بخش کشاورزی</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a href="#contact" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 26px; background: #F57C00; color: #0B2D4D; font-weight: 800">درخواست مشاوره</a>
+<a href="#products" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 26px; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 700">محصولات ما</a>
+</div>
+</div>
+</div>
+</div>
+
+
+<div data-slide="2" hidden style="position: relative; min-height: 600px; display: flex; align-items: center">
+<img src="images/banner-idea.jpg" alt="ساخت سازه بالابر در کارگاه آندیا" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; display: block">
+<div class="hero-shade" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div style="position: relative; width: 100%; max-width: 1240px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 56px) 120px; box-sizing: border-box; display: flex; justify-content: flex-end">
+<div style="display: flex; flex-direction: column; gap: 22px; max-width: 580px">
+<span style="font-size: 15px; font-weight: 700; color: #7FD3D5">تدبیر صنعت آندیا</span>
+<h2 style="margin: 0; font-size: clamp(2.4rem, 5.2vw, 4.4rem); line-height: 1.4; font-weight: 800">از ایده تا <span style="color: #F57C00">اجرا</span></h2>
+<span style="width: 140px; height: 4px; border-radius: 2px; background: #F57C00"></span>
+<p style="margin: 0; font-size: 18px; color: #DDE7F0">طراحی و ساخت تجهیزات صنعتی و کشاورزی با بالاترین کیفیت</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+<a href="#contact" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 26px; background: #F57C00; color: #0B2D4D; font-weight: 800">درخواست مشاوره</a>
+<a href="#services" style="display: inline-flex; align-items: center; height: 52px; padding: 0 26px; border-radius: 26px; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 700">آشنایی با خدمات</a>
+</div>
+</div>
+</div>
+</div>
+
+<svg aria-hidden="true" viewBox="0 0 220 220" style="position: absolute; left: -40px; bottom: -40px; width: 220px; height: 220px; pointer-events: none">
+<g fill="none" stroke="#2B5378" stroke-width="2"><circle cx="70" cy="150" r="58" stroke-width="14" stroke-dasharray="12 10"></circle><circle cx="70" cy="150" r="36"></circle><circle cx="160" cy="80" r="40" stroke-width="12" stroke-dasharray="10 9"></circle><circle cx="160" cy="80" r="22"></circle></g>
+</svg>
+<div aria-hidden="true" style="position: absolute; left: -70px; top: -40px; width: 300px; height: 70px; background: #0E8B8E; transform: rotate(-30deg); border-radius: 35px; pointer-events: none"></div>
+<div aria-hidden="true" style="position: absolute; left: -60px; top: 34px; width: 220px; height: 16px; background: #F57C00; transform: rotate(-30deg); border-radius: 8px; pointer-events: none"></div>
+<div aria-hidden="true" style="position: absolute; right: -60px; bottom: -30px; width: 260px; height: 60px; background: #0E8B8E; transform: rotate(-30deg); border-radius: 30px; pointer-events: none"></div>
+<div aria-hidden="true" style="position: absolute; right: -80px; bottom: -70px; width: 260px; height: 50px; background: #F57C00; transform: rotate(-30deg); border-radius: 25px; pointer-events: none"></div>
+<div style="position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 14px">
+<button type="button" aria-label="اسلاید قبلی" onclick="andiaSlide(-1)" style="width: 44px; height: 44px; border-radius: 22px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"></path></svg></button>
+<div style="display: flex; gap: 8px">
+<button type="button" aria-label="اسلاید ۱" class="dot" onclick="andiaGo(0)" style="width: 28px; height: 10px; border-radius: 5px; border: 0; padding: 0; background: #F57C00; cursor: pointer"></button>
+<button type="button" aria-label="اسلاید ۲" class="dot" onclick="andiaGo(1)" style="width: 10px; height: 10px; border-radius: 5px; border: 0; padding: 0; background: #FFFFFF; cursor: pointer"></button>
+</div>
+<button type="button" aria-label="اسلاید بعدی" onclick="andiaSlide(1)" style="width: 44px; height: 44px; border-radius: 22px; border: 2px solid #FFFFFF; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"></path></svg></button>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 72px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<span style="display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: #0E8B8E"><span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span>درباره ما</span>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.5; font-weight: 800">از ایده تا اجرا، در کنار صنعت</h2>
+<p style="margin: 0; font-size: 17px; color: #4B5563">تدبیر صنعت آندیا در زمینه مهندسی، طراحی و ساخت محصولات و تجهیزات صنعتی و کشاورزی فعالیت می‌کند و هر محصول را متناسب با نیاز مشتری طراحی و اجرا می‌کند. هدف ما ارائه راهکارهای مهندسی دقیق و قابل اعتماد است؛ از اولین ایده تا ساخت، نصب و پشتیبانی.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-top: 8px">
+<div style="background: #E6F4F7; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B7C7F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg><span style="font-size: 16px; font-weight: 800">طراحی متناسب با نیاز</span><span style="font-size: 14px; color: #4B5563">هر تجهیز برای کاربرد واقعی شما طراحی می‌شود.</span></div>
+<div style="background: #E6F4F7; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B7C7F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg><span style="font-size: 16px; font-weight: 800">ساخت با بالاترین کیفیت</span><span style="font-size: 14px; color: #4B5563">کنترل کیفیت در تمام مراحل ساخت.</span></div>
+<div style="background: #E6F4F7; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B7C7F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7 .9L21 7.5"></path><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"></path></svg><span style="font-size: 16px; font-weight: 800">همراهی تا پایان کار</span><span style="font-size: 14px; color: #4B5563">نصب، راه‌اندازی و پشتیبانی پس از تحویل.</span></div>
+</div>
+</div>
+<div style="position: relative; padding: 18px 18px 0 0">
+<div aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 160px; height: 160px; border-radius: 20px; background: #0E8B8E"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -18px; left: -18px; width: 110px; height: 110px; border-radius: 20px; background: #F57C00"></div>
+<img src="images/photo-workshop.jpg" alt="کارگاه ساخت تجهیزات آندیا" style="position: relative; display: block; width: 100%; height: 440px; object-fit: cover; object-position: 50% 50%; border-radius: 20px">
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services" style="background: #E6F4F7">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 40px)">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; margin-bottom: 56px">
+<span style="display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: #0B7C7F"><span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span>چه کاری انجام می‌دهیم<span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span></span>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.5; font-weight: 800">خدمات ما</h2>
+<p style="margin: 0; font-size: 17px; color: #4B5563; max-width: 560px">ارائه خدمات مهندسی و ساخت تجهیزات متناسب با نیاز صنایع و بخش کشاورزی</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px">
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">مهندسی و طراحی</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">طراحی ماشین‌آلات و تجهیزات صنعتی و کشاورزی متناسب با نیاز شما.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M4 21V10l5 3V10l5 3V6l6 4v11"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">ساخت ماشین‌آلات صنعتی</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">ساخت دقیق ماشین‌آلات در کارگاه آندیا، مطابق نقشه‌های مهندسی و استانداردهای صنعتی.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">ساخت ماشین‌آلات کشاورزی</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">طراحی و ساخت ادوات و تجهیزات کشاورزی مقاوم، کاربردی و متناسب با شرایط کار در مزرعه.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">نصب و راه‌اندازی</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">نصب تجهیزات در محل و راه‌اندازی کامل آن‌ها توسط تیم فنی ما.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">تعمیر و نگهداری</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">سرویس، تعمیر و بهینه‌سازی تجهیزات برای کارکرد پایدار و طول عمر بیشتر.</p></article>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; border-bottom: 4px solid #0E8B8E"><span style="width: 56px; height: 56px; border-radius: 16px; background: #E6F4F7; color: #0B2D4D; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7 .9L21 7.5"></path><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"></path></svg></span><h3 style="margin: 6px 0 0; font-size: 20px; font-weight: 800">ساخت تجهیزات سفارشی</h3><p style="margin: 0; color: #4B5563; font-size: 15.5px">طراحی و ساخت تجهیزات و سازه‌های ویژه برای نیازهای خاص صنعتی و کشاورزی.</p></article>
+</div>
+</div>
+</section>
+
+<!-- Process -->
+<section style="background: #0B2D4D; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 40px)">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; margin-bottom: 64px">
+<span style="display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: #7FD3D5"><span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span>روش کار ما<span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span></span>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.5; font-weight: 800">از ایده تا <span style="color: #F57C00">اجرا</span> در چهار گام</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px">
+<li style="border-top: 2px solid #0E8B8E; padding-top: 28px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 40px; font-weight: 800; line-height: 1; color: #F57C00">۰۱</span><h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 800">بررسی نیاز</h3><p style="margin: 0; color: #B9C8D8; font-size: 15.5px">نیاز کارخانه یا مزرعه شما را بررسی و در صورت لزوم از محل بازدید می‌کنیم.</p></li>
+<li style="border-top: 2px solid #0E8B8E; padding-top: 28px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 40px; font-weight: 800; line-height: 1; color: #F57C00">۰۲</span><h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 800">طراحی مهندسی</h3><p style="margin: 0; color: #B9C8D8; font-size: 15.5px">طرح فنی، زمان‌بندی و برآورد هزینه را ارائه می‌دهیم.</p></li>
+<li style="border-top: 2px solid #0E8B8E; padding-top: 28px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 40px; font-weight: 800; line-height: 1; color: #F57C00">۰۳</span><h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 800">ساخت</h3><p style="margin: 0; color: #B9C8D8; font-size: 15.5px">تجهیزات در کارگاه ما با کنترل کیفیت در هر مرحله ساخته می‌شود.</p></li>
+<li style="border-top: 2px solid #0E8B8E; padding-top: 28px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 40px; font-weight: 800; line-height: 1; color: #F57C00">۰۴</span><h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 800">تحویل و پشتیبانی</h3><p style="margin: 0; color: #B9C8D8; font-size: 15.5px">نصب، راه‌اندازی و پشتیبانی پس از تحویل.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- Products -->
+<section id="products" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 40px)">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; margin-bottom: 56px">
+<span style="display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: #0B7C7F"><span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span>زمینه‌های فعالیت<span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span></span>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.5; font-weight: 800">محصولات صنعتی و کشاورزی</h2>
+<p style="margin: 0; font-size: 17px; color: #4B5563; max-width: 600px">آندیا محصولات و تجهیزات را برای دو بخش اصلی طراحی و تولید می‌کند: صنعت و کشاورزی.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 28px">
+
+<article style="border-radius: 24px; overflow: hidden; background: #F4F8FA; display: flex; flex-direction: column">
+<svg viewBox="0 0 560 320" role="img" aria-label="تصویرسازی محصولات صنعتی" style="display: block; width: 100%; height: auto">
+<rect width="560" height="320" fill="#0B2D4D"></rect>
+<path d="M0 270H560V320H0Z" fill="#0A2640"></path>
+<g fill="#2B5378"><circle cx="222" cy="56" r="10"></circle><circle cx="238" cy="38" r="13"></circle><circle cx="262" cy="26" r="9"></circle></g>
+<g fill="#16416A"><path d="M50 270V160L100 130V160L150 130V160L200 130V160L250 130V270Z"></path><rect x="210" y="70" width="20" height="80"></rect></g>
+<g fill="#0E8B8E"><rect x="75" y="195" width="26" height="20" rx="3"></rect><rect x="125" y="195" width="26" height="20" rx="3"></rect><rect x="175" y="195" width="26" height="20" rx="3"></rect><rect x="75" y="230" width="26" height="20" rx="3"></rect><rect x="125" y="230" width="26" height="20" rx="3"></rect><rect x="175" y="230" width="26" height="20" rx="3"></rect></g>
+<circle cx="400" cy="155" r="74" fill="none" stroke="#F57C00" stroke-width="20" stroke-dasharray="16 13"></circle>
+<circle cx="400" cy="155" r="62" fill="#F57C00"></circle>
+<circle cx="400" cy="155" r="26" fill="#0B2D4D"></circle>
+<circle cx="300" cy="232" r="36" fill="none" stroke="#0E8B8E" stroke-width="12" stroke-dasharray="10 8"></circle>
+<circle cx="300" cy="232" r="29" fill="#0E8B8E"></circle>
+<circle cx="300" cy="232" r="11" fill="#0B2D4D"></circle>
+<path d="M330 320C420 290 500 250 560 190V230C510 275 440 305 380 320Z" fill="#0E8B8E"></path>
+<path d="M410 320C475 302 522 278 560 248V278C530 298 492 313 455 320Z" fill="#F57C00"></path>
+</svg>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 24px; font-weight: 800">محصولات صنعتی</h3>
+<p style="margin: 0; font-size: 16px; color: #4B5563">طراحی و ساخت ماشین‌آلات و تجهیزات برای کارخانه‌ها و خطوط تولید، متناسب با نیاز هر صنعت.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 20px; font-size: 15px; font-weight: 500">
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #F57C00"></span>فن‌ها و دمنده‌های صنعتی</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #F57C00"></span>سازه‌ها و بالابرهای فلزی</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #F57C00"></span>ماشین‌آلات خط تولید</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #F57C00"></span>تجهیزات سفارشی صنعتی</li>
+</ul>
+</div>
+</article>
+
+<article style="border-radius: 24px; overflow: hidden; background: #F4F8FA; display: flex; flex-direction: column">
+<svg viewBox="0 0 560 320" role="img" aria-label="تصویرسازی محصولات کشاورزی" style="display: block; width: 100%; height: auto">
+<rect width="560" height="320" fill="#0B7C7F"></rect>
+<circle cx="460" cy="78" r="38" fill="#F57C00"></circle>
+<path d="M0 200C120 150 260 160 360 185C440 205 500 190 560 170V320H0Z" fill="#0A6A6D"></path>
+<path d="M0 240C140 215 300 220 560 250V320H0Z" fill="#0B2D4D"></path>
+<g stroke="#16416A" stroke-width="3" fill="none"><path d="M0 268C160 248 320 253 560 278"></path><path d="M0 293C160 275 320 281 560 303"></path></g>
+<rect x="168" y="158" width="7" height="34" fill="#E6F4F7"></rect>
+<rect x="150" y="190" width="110" height="34" rx="6" fill="#F57C00"></rect>
+<path d="M215 190V140H268L275 190Z" fill="#F57C00"></path>
+<path d="M224 150H261L265 182H224Z" fill="#E6F4F7"></path>
+<circle cx="252" cy="230" r="38" fill="#0A2640"></circle>
+<circle cx="252" cy="230" r="16" fill="#E6F4F7"></circle>
+<circle cx="165" cy="238" r="22" fill="#0A2640"></circle>
+<circle cx="165" cy="238" r="8" fill="#E6F4F7"></circle>
+<g stroke="#F5C26B" stroke-width="3" stroke-linecap="round"><path d="M380 300V232"></path><path d="M410 296V222"></path><path d="M440 302V228"></path><path d="M470 298V220"></path><path d="M500 304V230"></path></g>
+<g fill="#F5C26B">
+<ellipse cx="376" cy="244" rx="4" ry="9" transform="rotate(-25 376 244)"></ellipse><ellipse cx="384" cy="238" rx="4" ry="9" transform="rotate(25 384 238)"></ellipse><ellipse cx="380" cy="228" rx="4" ry="9"></ellipse>
+<ellipse cx="406" cy="234" rx="4" ry="9" transform="rotate(-25 406 234)"></ellipse><ellipse cx="414" cy="228" rx="4" ry="9" transform="rotate(25 414 228)"></ellipse><ellipse cx="410" cy="218" rx="4" ry="9"></ellipse>
+<ellipse cx="436" cy="240" rx="4" ry="9" transform="rotate(-25 436 240)"></ellipse><ellipse cx="444" cy="234" rx="4" ry="9" transform="rotate(25 444 234)"></ellipse><ellipse cx="440" cy="224" rx="4" ry="9"></ellipse>
+<ellipse cx="466" cy="232" rx="4" ry="9" transform="rotate(-25 466 232)"></ellipse><ellipse cx="474" cy="226" rx="4" ry="9" transform="rotate(25 474 226)"></ellipse><ellipse cx="470" cy="216" rx="4" ry="9"></ellipse>
+<ellipse cx="496" cy="242" rx="4" ry="9" transform="rotate(-25 496 242)"></ellipse><ellipse cx="504" cy="236" rx="4" ry="9" transform="rotate(25 504 236)"></ellipse><ellipse cx="500" cy="226" rx="4" ry="9"></ellipse>
+</g>
+</svg>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 24px; font-weight: 800">محصولات کشاورزی</h3>
+<p style="margin: 0; font-size: 16px; color: #4B5563">طراحی و ساخت ادوات و تجهیزات کشاورزی مقاوم و کاربردی برای کشاورزان و واحدهای تولیدی بخش کشاورزی.</p>
+<ul style="list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px 20px; font-size: 15px; font-weight: 500">
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #0E8B8E"></span>ادوات و ماشین‌آلات کشاورزی</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #0E8B8E"></span>تجهیزات فرآوری محصولات کشاورزی</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #0E8B8E"></span>سازه‌های فلزی کشاورزی</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 8px; height: 8px; border-radius: 4px; background: #0E8B8E"></span>تجهیزات سفارشی کشاورزی</li>
+</ul>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section style="position: relative; overflow: hidden; background: #0E8B8E">
+<div aria-hidden="true" style="position: absolute; left: -60px; top: -40px; width: 320px; height: 90px; background: #F57C00; transform: rotate(-18deg); border-radius: 50px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 64px clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-direction: column; gap: 6px; flex: 1 1 480px">
+<h2 style="margin: 0; font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.5; font-weight: 800; color: #FFFFFF">پروژه صنعتی یا کشاورزی در ذهن دارید؟</h2>
+<p style="margin: 0; font-size: 17px; color: #FFFFFF">با کارشناسان ما تماس بگیرید تا بهترین راهکار را با هم پیدا کنیم.</p>
+</div>
+<a href="tel:09209459190" style="display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 28px; background: #0B2D4D; color: #FFFFFF; font-weight: 800" dir="ltr">0920 945 9190<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></a>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px clamp(16px, 4vw, 40px)">
+<div style="position: relative; overflow: hidden; background: #0B2D4D; border-radius: 32px; padding: clamp(28px, 5vw, 64px); color: #FFFFFF">
+<div aria-hidden="true" style="position: absolute; left: -80px; top: -46px; width: 320px; height: 80px; background: #0E8B8E; transform: rotate(-28deg); border-radius: 40px"></div>
+<div aria-hidden="true" style="position: absolute; left: -70px; top: 36px; width: 240px; height: 18px; background: #F57C00; transform: rotate(-28deg); border-radius: 9px"></div>
+<svg aria-hidden="true" viewBox="0 0 200 200" style="position: absolute; right: -50px; bottom: -50px; width: 220px; height: 220px"><g fill="none" stroke="#16416A"><circle cx="100" cy="100" r="70" stroke-width="16" stroke-dasharray="14 11"></circle><circle cx="100" cy="100" r="44" stroke-width="3"></circle></g></svg>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: clamp(32px, 5vw, 64px); align-items: center">
+
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; display: flex; align-items: center; gap: 14px; font-size: clamp(1.9rem, 3.4vw, 2.8rem); line-height: 1.5; font-weight: 800; color: #FFFFFF"><span aria-hidden="true" style="flex: none; width: 36px; height: 4px; border-radius: 2px; background: #F57C00"></span>تماس با ما</h2>
+<p style="margin: 0; font-size: 18px; color: #C9D8E6; max-width: 480px">برای مشاوره و یا ثبت سفارش از هر یک از راه‌های مقابل با ما در ارتباط باشید.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="tel:09209459190" style="display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 26px; border-radius: 27px; background: #F57C00; color: #0B2D4D; font-weight: 800"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>همین حالا تماس بگیرید</a>
+<a href="mailto:andia.industrialsolution@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 26px; border-radius: 27px; border: 2px solid #0E8B8E; color: #FFFFFF; font-weight: 700"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-9 5.7a2 2 0 0 1-2 0L2 7"></path></svg>ارسال ایمیل</a>
+</div>
+</div>
+
+<div style="background: #FFFFFF; color: #0B2D4D; border-radius: 24px; padding: clamp(8px, 2vw, 12px) clamp(16px, 3vw, 28px); box-shadow: 0 24px 48px #00000033">
+<div style="display: flex; gap: 16px; align-items: center; padding: 20px 0; border-bottom: 1px solid #E3EEF1">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #E6F4F7; color: #0B7C7F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #6B7280">تلفن</span><div dir="ltr" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 12px; font-size: clamp(15px, 3.8vw, 18px); font-weight: 800"><a href="tel:09209459190">0920 945 9190</a><span aria-hidden="true" style="color: #9AA5B1; font-weight: 400">|</span><a href="tel:09981411882">0998 141 1882</a></div></div>
+</div>
+<div style="display: flex; gap: 16px; align-items: center; padding: 20px 0; border-bottom: 1px solid #E3EEF1">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #E6F4F7; color: #0B7C7F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-9 5.7a2 2 0 0 1-2 0L2 7"></path></svg></span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #6B7280">ایمیل</span><a href="mailto:andia.industrialsolution@gmail.com" dir="ltr" style="text-align: right; font-size: clamp(13px, 3.4vw, 17px); font-weight: 800; overflow-wrap: anywhere">andia.industrialsolution@gmail.com</a></div>
+</div>
+<div style="display: flex; gap: 16px; align-items: center; padding: 20px 0; border-bottom: 1px solid #E3EEF1">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #E6F4F7; color: #0B7C7F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg></span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #6B7280">اینستاگرام</span><a href="https://www.instagram.com/andia_industrialsolutions/" dir="ltr" style="text-align: right; font-size: clamp(13px, 3.4vw, 17px); font-weight: 800; overflow-wrap: anywhere">andia_industrialsolutions</a></div>
+</div>
+<div style="display: flex; gap: 16px; align-items: center; padding: 20px 0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 24px; background: #E6F4F7; color: #0B7C7F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 2px; flex: 1"><span style="font-size: 13px; color: #6B7280">آدرس</span><span style="font-size: 17px; font-weight: 800">زنجان، ایران</span></div>
+<a href="#location" style="flex: none; display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 20px; background: #E6F4F7; color: #0B7C7F; font-size: 14px; font-weight: 800">نقشه</a>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- Location -->
+<section id="location" style="background: #E6F4F7">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px clamp(20px, 4vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 40px; align-items: stretch">
+<div style="display: flex; flex-direction: column; gap: 20px; justify-content: center">
+<span style="display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: #0B7C7F"><span style="width: 28px; height: 3px; border-radius: 2px; background: #F57C00"></span>موقعیت ما</span>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.5; font-weight: 800">آدرس کارگاه آندیا</h2>
+<div style="display: flex; gap: 16px; align-items: center"><span style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2D4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><span style="font-size: 18px; font-weight: 700">زنجان، ایران</span></div>
+<p style="margin: 0; font-size: 16px; color: #4B5563">برای بازدید از کارگاه، لطفاً پیش از مراجعه با ما تماس بگیرید.</p>
+<a id="andia-directions" href="https://maps.app.goo.gl/PhHT258BaZzuup7bA" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 26px; border-radius: 26px; background: #0B2D4D; color: #FFFFFF; font-weight: 800">مسیریابی<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 19-9-9 19-2-8-8-2z"></path></svg></a>
+</div>
+<div id="andia-map" style="min-height: 380px; border-radius: 24px; overflow: hidden; background: #CFE6EC"><iframe id="andia-map-frame" title="نقشه محل کارگاه آندیا" loading="lazy" style="display: block; width: 100%; height: 100%; min-height: 380px; border: 0"></iframe></div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer style="position: relative; overflow: hidden; background: #0B2D4D; color: #B9C8D8">
+<div aria-hidden="true" style="position: absolute; left: -90px; bottom: -40px; width: 300px; height: 70px; background: #0E8B8E; transform: rotate(-20deg); border-radius: 40px"></div>
+<div aria-hidden="true" style="position: absolute; left: -110px; bottom: -80px; width: 300px; height: 60px; background: #F57C00; transform: rotate(-20deg); border-radius: 40px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 72px clamp(20px, 4vw, 40px) 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<img src="images/andia-logo.png" alt="Andia Industrial Solutions" style="height: 64px; width: auto; align-self: flex-start">
+<p style="margin: 0; font-size: 15px">تدبیر صنعت آندیا — مهندسی، طراحی و ساخت محصولات صنعتی و کشاورزی</p>
+</div>
+<nav aria-label="دسترسی سریع" style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 15px; font-weight: 800; color: #FFFFFF; margin-bottom: 4px">دسترسی سریع</span><a href="#about" style="color: #B9C8D8">درباره ما</a><a href="#services" style="color: #B9C8D8">خدمات</a><a href="#products" style="color: #B9C8D8">محصولات</a><a href="#contact" style="color: #B9C8D8">تماس با ما</a><a href="#location" style="color: #B9C8D8">موقعیت ما</a></nav>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><span style="font-weight: 800; color: #FFFFFF; margin-bottom: 4px">در تماس باشید</span><span dir="ltr" style="text-align: right">0920 945 9190 | 0998 141 1882</span><span dir="ltr" style="text-align: right; word-break: break-all">andia.industrialsolution@gmail.com</span><span>زنجان، ایران</span></div>
+</div>
+<div style="margin-top: 56px; padding-top: 24px; border-top: 1px solid #1E4568; font-size: 14px">© تمامی حقوق برای تدبیر صنعت آندیا محفوظ است.</div>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var cur=0;
+  function show(i){
+    var sl=document.querySelectorAll('[data-slide]'), d=document.querySelectorAll('.dot');
+    cur=(i+sl.length)%sl.length;
+    sl.forEach(function(el,k){ if(k===cur) el.removeAttribute('hidden'); else el.setAttribute('hidden',''); });
+    d.forEach(function(el,k){ el.style.width=k===cur?'28px':'10px'; el.style.background=k===cur?'#F57C00':'#FFFFFF'; });
+  }
+  window.andiaSlide=function(n){ show(cur+n); };
+  window.andiaGo=function(i){ show(i); };
+  setInterval(function(){ show(cur+1); }, 6000);
+})();
+</script>
+<script>
+(function(){
+  var L=window.ANDIA_LOCATION, d=0.008;
+  var bbox=[L.lng-d, L.lat-d/1.5, L.lng+d, L.lat+d/1.5].join(',');
+  document.getElementById('andia-map-frame').src='https://maps.google.com/maps?q='+L.lat+','+L.lng+'&z=16&hl=fa&output=embed';
+  document.getElementById('andia-directions').href='https://www.google.com/maps/dir/?api=1&destination='+L.lat+','+L.lng;
+})();
+</script>
+</body>
+</html>
